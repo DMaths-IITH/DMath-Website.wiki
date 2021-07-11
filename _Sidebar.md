@@ -4,4 +4,5 @@
 > > > [Accordion](https://github.com/DMaths-IITH/DMath-Website/wiki/Accordion)    
 > > > [InfoView](https://github.com/DMaths-IITH/DMath-Website/wiki/InfoView)    
 > > > [BatchView](https://github.com/DMaths-IITH/DMath-Website/wiki/BatchView)    
-> > > [ImageView](https://github.com/DMaths-IITH/DMath-Website/wiki/ImageView)
+> > > [ImageView](https://github.com/DMaths-IITH/DMath-Website/wiki/ImageView)    
+> > > [Carousel](https://github.com/DMaths-IITH/DMath-Website/wiki/Carousel)    
