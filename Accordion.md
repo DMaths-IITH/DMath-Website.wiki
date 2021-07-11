@@ -2,7 +2,7 @@
 This is a 'data' component and its json equivalent representation is given by the interface AccordionModel. Each object of this type is converted to a piece of UI during the build.
 
 ## Props:
-```
+```typescript
 interface AccordionProps{
     component_id: string;
     edit_mode: boolean;
@@ -11,7 +11,7 @@ interface AccordionProps{
 ```
 
 ## State:
-```
+```typescript
 interface AccordionState{
     expand: Boolean;
     data: AccordionModel;
@@ -19,7 +19,7 @@ interface AccordionState{
 ```
 
 ## Data models:
-```
+```typescript
 interface AccordionModel{
     title: string;
     content: string;
