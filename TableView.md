@@ -1,4 +1,5 @@
 # Component - TableView
+This is a 'data' component and its json equivalent representation is given by the interface TableViewModel. Each object of this type is converted to a piece of UI during the build.
 
 ## Props:
 ```
