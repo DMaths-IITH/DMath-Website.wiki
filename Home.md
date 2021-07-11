@@ -1,8 +1,8 @@
-# DMath website documentation!
+# DMath website documentation
 Hi and welcome! These docs provide a detailed information on the architecture, code and other details of the website. For any queries that are not answered by these docs, please reach out to [AnuragReddy2000](mailto:anuragreddy1000@gmail.com).
 
 ## Prerequisites:
-The website is built using Gatsby, a static site generator for React applications. So this article assumes that you are familiar with web development (HTML, CSS, JS, NodeJS, React and other concepts like SSG etc).
+The website is built using Gatsby, a static site generator for React applications. So this article assumes that you are familiar with basics of web development (HTML, CSS, JS, React).
 
 ## Getting started:
 Before we go into the details of the design and architecture, It is important to know what were the objectives of this project.
