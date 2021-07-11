@@ -18,5 +18,6 @@
 > > > [DeployUtils](https://github.com/DMaths-IITH/DMath-Website/wiki/DeployUtils)    
 > > > [FirebaseUtils](https://github.com/DMaths-IITH/DMath-Website/wiki/FirebaseUtils)    
 > > > [IconmapUtils](https://github.com/DMaths-IITH/DMath-Website/wiki/IconmapUtils)    
+> > > [PageUtils](https://github.com/DMaths-IITH/DMath-Website/wiki/PageUtils)    
 
  
