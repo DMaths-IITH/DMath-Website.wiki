@@ -1,4 +1,5 @@
 [Home](https://github.com/DMaths-IITH/DMath-Website/wiki/)
+> [How Gatsby works](https://github.com/DMaths-IITH/DMath-Website/wiki/How-Gatsby-works)    
 > [Project Structure](https://github.com/DMaths-IITH/DMath-Website/wiki/Project-Structure)
 > > [Components](https://github.com/DMaths-IITH/DMath-Website/wiki/Components)    
 > > > [Accordion](https://github.com/DMaths-IITH/DMath-Website/wiki/Accordion)    
