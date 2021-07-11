@@ -8,6 +8,7 @@
 > > > [ImageView](https://github.com/DMaths-IITH/DMath-Website/wiki/ImageView)    
 > > > [InfoView](https://github.com/DMaths-IITH/DMath-Website/wiki/InfoView)    
 > > > [Marquee](https://github.com/DMaths-IITH/DMath-Website/wiki/Marquee)   
+> > > [ProfileView](https://github.com/DMaths-IITH/DMath-Website/wiki/ProfileView)   
 > > > [PublicationView](https://github.com/DMaths-IITH/DMath-Website/wiki/PublicationView)    
 > > > [Table](https://github.com/DMaths-IITH/DMath-Website/wiki/Table)    
 
