@@ -13,4 +13,5 @@
 > > > [PublicationView](https://github.com/DMaths-IITH/DMath-Website/wiki/PublicationView)    
 > > > [Table](https://github.com/DMaths-IITH/DMath-Website/wiki/Table)    
 
+> > [Models](https://github.com/DMaths-IITH/DMath-Website/wiki/Models)
  
