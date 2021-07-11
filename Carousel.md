@@ -18,7 +18,7 @@ interface CarouselState{
 ```
 
 ## Data model:
-```
+```typescript
 interface CarouselModel{
     images: string[];
 }
