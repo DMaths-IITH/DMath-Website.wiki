@@ -1,5 +1,6 @@
 # Components:
 The set of components used in this project are:
+- Accordion
 - AddNew
 - AdminBar
 - BatchView
@@ -15,7 +16,6 @@ The set of components used in this project are:
 - SelectView
 - Swipeable
 - Table
-- TableView
 
 Broadly speaking, the above components can be classified into two groups, Data components and Util components.
 - The data components are those components which just receive an object and display data contained in it. Each of these components has a data model associated with it. Moreover, all these components have the same props: 
