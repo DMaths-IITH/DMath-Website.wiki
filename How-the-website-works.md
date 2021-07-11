@@ -58,3 +58,6 @@ The following points are fundamental to our design/architecture.
 ``` 
 - The value of the key "options" specifies the various sections present in the page and the value corresponding to each of the section names contains the components for that section.
 - Whenever a page is edited, it is the corresponding json representation that is modified. After the changes are saved to the datastore, when the deploy button is pressed, then the automation script is triggered which rebuilds the website and deploys it to our server.
+
+## The flow of events:
+![Flow-Diagram](https://lh3.googleusercontent.com/LvEUh9U3ZGi6vlRl-R5IHC7Ci60iqom8rOatvnXkVnT7O76dl0MoD4k9KlP0Y10wTmh5A5QZAvK9inFPVs3Hty_OGWjqtdlfO85Vd7fy2d3l7eZn7jsJ2umbq4U6BWe9MUsCPo5i-w=w2400)
