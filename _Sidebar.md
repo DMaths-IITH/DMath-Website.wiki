@@ -14,5 +14,6 @@
 > > > [Table](https://github.com/DMaths-IITH/DMath-Website/wiki/Table)    
 
 > > [Models](https://github.com/DMaths-IITH/DMath-Website/wiki/Models)    
-> > [Utils](https://github.com/DMaths-IITH/DMath-Website/wiki/Utils)
+> > [Utils](https://github.com/DMaths-IITH/DMath-Website/wiki/Utils)    
+> > > [FirebaseUtils](https://github.com/DMaths-IITH/DMath-Website/wiki/FirebaseUtils)
  
