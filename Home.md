@@ -6,7 +6,7 @@ The website is built using Gatsby, a static site generator for React application
 
 ## Getting started:
 Before we go into the details of the design and architecture, It is important to know what were the objectives of this project.
-As the website went various iterations and changes, certain points became very prominent:
+As the website underwent various iterations and changes, certain points became very prominent:
 - There are regular updates required in certain portions of the website.
 - People who have the authorization to made content changes need not necessarily know how to code.
 - The current IITH servers where the site is hosted are [Apache HTTP](https://httpd.apache.org/) servers, meaning they are simple static file servers.
