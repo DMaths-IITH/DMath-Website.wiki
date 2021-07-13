@@ -2,6 +2,7 @@
 - [How Gatsby works](https://github.com/DMaths-IITH/DMath-Website/wiki/How-Gatsby-works)    
 - [How the website works](https://github.com/DMaths-IITH/DMath-Website/wiki/How-the-website-works)    
 - [Automated Deployment](https://github.com/DMaths-IITH/DMath-Website/wiki/Automated-Deployment)    
+- [The Build Process](https://github.com/DMaths-IITH/DMath-Website/wiki/The-Build-Process)    
 - [Project Structure](https://github.com/DMaths-IITH/DMath-Website/wiki/Project-Structure)    
 - [Components](https://github.com/DMaths-IITH/DMath-Website/wiki/Components)    
   -  [Accordion](https://github.com/DMaths-IITH/DMath-Website/wiki/Accordion)    
